@@ -5,10 +5,10 @@ Norm of this array:
 
 
 
-`
+```
 ["default" => [
   "type" => "popup",  // Two type are available ( popup, default)
   "message" => "Your error message", //This is the message of your error
   "" => ""
 ]]
-`
+```
