@@ -6,9 +6,12 @@ Norm of this array:
 
 
 ```
-["default" => [
-  "type" => "popup",  // Two type are available ( popup, default)
-  "message" => "Your error message", //This is the message of your error
-  "" => ""
-]]
+ ['alert' =>
+    [
+        'type' => 'popup',  //Two type are available ('popup' and 'default') 
+        'title' => 'An title of your message',
+        'message' => 'An message of your error or success message',
+        'style' => 'error' //You need to make ('error' for error message, 'success' for success message, 'warning( for warning message)
+    ]
+]
 ```
