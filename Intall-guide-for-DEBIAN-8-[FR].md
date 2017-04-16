@@ -7,7 +7,7 @@ Quand vous avez votre VPS, vous pouvez vous y connecter en utilisant une connect
 Une fois connecté, suivez les étapes suivantes.
 
 1. Copiez cette commande dans le terminal `apt-get update; apt-get upgrade`
-2. Copiez cette commande dans le terminal `apt-get install apache2 php5 php5-curl`
+2. Copiez cette commande dans le terminal `apt-get install apache2 php5 php5-curl unzip`
 3. Copiez cette commande dans le terminal `apt-get install mysql-server` et suivez le quide d'installation (en anglais).  
 4. Copiez cette commande dans le terminal `apt-get install phpmyadmin` et suivez le quide d'installation (en anglais).
 5. Editez ce fichier (/etc/apache2/apache2.conf) avec cette commande `sudo nano /etc/apache2/apache2.conf` et cherchez cette ligne:
