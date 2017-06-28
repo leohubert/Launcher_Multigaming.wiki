@@ -11,7 +11,7 @@ Norm of this array:
         'type' => 'popup',  //Two type are available ('popup' and 'default') 
         'title' => 'An title of your message',
         'message' => 'An message of your error or success message',
-        'style' => 'error' //You need to make ('error' for error message, 'success' for success message, 'warning( for warning message)
+        'style' => 'error' //You need to make ('error' for error message, 'success' for success message, 'warning' for warning message)
     ]
 ]
 ```
