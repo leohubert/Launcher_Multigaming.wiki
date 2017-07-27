@@ -1,1 +1,1 @@
-Copyright 2016 Léo HUBERT
+Copyright 2014-2017 Léo HUBERT
