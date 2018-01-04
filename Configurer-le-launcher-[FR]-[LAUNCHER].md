@@ -16,7 +16,7 @@ bool modDev = true; /* enable or disable modDev */
 ```
 Vous devez changer ces trois variables.
 La variable "communityName" c'est le nom de votre communauté ;)
-La variable "apiUrl" est très importante, c'est grâce à celle ci que le launcher va pouvoir se connecter au panel, changez sa valeur par "http://ipdevotrepvs/api/"
+La variable "apiUrl" est très importante, c'est grâce à celle ci que le launcher va pouvoir se connecter au panel, changez sa valeur par "http://ipdevotrepvs/"
 Le "modeDev" sert à désactiver la vérification automatique des mises à jours du launcher à son lancement. 
 
 Une fois le tout configuré, n'oubliez pas de changer les logos qui se trouve sur le launcher ;)
