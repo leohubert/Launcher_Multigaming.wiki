@@ -1,3 +1,6 @@
+### Avant de faire cela vous devez suivre ce tutoriel !!
+
+
 Pour commencer téléchargez Visual Studio 2017 [https://www.visualstudio.com/fr/](https://www.visualstudio.com/fr/)
 
 Une fois Visul Studio d'installé sur votre PC, télécharger le Launcher Mutligaming [ici](https://github.com/MrDarkSkil/Launcher_Multigaming/releases/tag/v5.0), décompressez le .zip et déplacez vous dedans.
