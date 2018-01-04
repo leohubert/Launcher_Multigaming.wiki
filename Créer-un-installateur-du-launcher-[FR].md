@@ -1,5 +1,5 @@
 ### Avant de faire cela vous devez suivre cette étape !!
-
+https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Configurer-le-launcher-%5BFR%5D-%5BLAUNCHER%5D
 
 Pour que vos joueurs puisse pouvoir utiliser votre launcher, il va falloir créer un installer.
 
@@ -8,4 +8,3 @@ Un installer va permettre tout simplement à un utilisateur d'installer le launc
 Pour cela téléchargez le logiciel Inno Setup suivant: http://www.jrsoftware.org/isinfo.php
 
 Puis vous devez tout simplement créer un installer avec tout le contenu du dossier "Debug".
-
