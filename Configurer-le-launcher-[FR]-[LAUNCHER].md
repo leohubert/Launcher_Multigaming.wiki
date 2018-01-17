@@ -27,3 +27,24 @@ Une fois le tout configuré, n'oubliez pas de changer les logos qui se trouve su
 puis compilez le tout.
 
 Une fois compiler, n’oubliez pas d'upload le launcher depuis le panel dans l'onglet "Settings", si il y a une erreur uploadez la grâce à FileZilla, dans le dossier "/var/www/html/games/launcher/" et renomer votre launcher en "launcher.exe"
+
+
+### ATTENTION ! ⚠️ 
+
+Si vous avez un erreur lors de la compilation du type: 
+```
+Erreur : CS0246
+Message :	Le nom de type ou d'espace de noms 'RestSharp' est introuvable (vous manque-t-il une directive using ou une référence d'assembly ?)
+File :	C:...\Launcher_Multigaming-5.0\LauncherArma3\LauncherArma3\serverChoose.cs
+ligne :	3
+État :	Actif
+```
+
+Vous devez réinstaller manuellement les dépendances du launcher grâce à NuGet.
+Pour ce faire aller dans:
+> Tools > Nuget Package Manager > Package Manager Console
+
+Et tapez la commande : `Install-Package RestSharp`
+
+
+Si vous avez d'autres problèmes n'hésitez pas à ouvrir une **[Issue](https://github.com/MrDarkSkil/Launcher_Multigaming/issues/new)**
