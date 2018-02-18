@@ -8,8 +8,8 @@ Une fois connecté, suivez les étapes suivantes.
 
 1. Copiez cette commande dans le terminal `apt-get update; apt-get upgrade`
 2. Copiez cette commande dans le terminal <br>
-`echo "deb http://packages.dotdeb.org jessie all" > /etc/apt/sources.list.d/dotdeb.list
-wget -O- https://www.dotdeb.org/dotdeb.gpg | apt-key add - apt update`<br>
+```echo "deb http://packages.dotdeb.org jessie all" > /etc/apt/sources.list.d/dotdeb.list
+wget -O- https://www.dotdeb.org/dotdeb.gpg | apt-key add - apt update```<br>
 3. Copiez cette commande dans le terminal `apt install php7.0 libapache2-mod-php7.0 php7.0-mysql php7.0-curl php7.0-json php7.0-gd php7.0-mcrypt php7.0-msgpack php7.0-memcached php7.0-intl php7.0-sqlite3 php7.0-gmp php7.0-geoip php7.0-mbstring php7.0-xml php7.0-zip apache2 unzip`
 4. Copiez cette commande dans le terminal `apt-get install mysql-server` et suivez le quide d'installation (en anglais).  
 5. Copiez cette commande dans le terminal `apt-get install phpmyadmin` et suivez le quide d'installation (en anglais).
