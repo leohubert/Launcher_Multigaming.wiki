@@ -38,4 +38,3 @@ puis éditez la
 10. Puis, téléchargez le webpanel avec la command `wget https://github.com/MrDarkSkil/Launcher_Multigaming/archive/webpanel.zip; unzip webpanel.zip; mv Launcher_Multigaming-webpanel html`
 11. Copiez cette comamnde dans le terminal `chown -R www-data:www-data /var/www/html/games/; chmod -R 777 /var/www/html/configs/;`
 12. Dans votre navigateur, rendez-vous sur l'IP de votre VPS et suivez les étapes
-13. A l'instant ou vous devrez insérez votre LocalPath il faudra que celui-ci soit au format `games/lenomchoisi`
