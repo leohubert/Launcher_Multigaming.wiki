@@ -1,7 +1,7 @@
 For install this panel you need to have a little VPS or more biggest and you need to have DEBIAN 8 on this VPS
 
 
-Reccomended minimal specs required: https://www.ovh.com/fr/vps/vps-ssd.xml
+Recommended minimal specs required: https://www.ovh.com/fr/vps/vps-ssd.xml
 
 When you have setup a VPS you can connect to it using SSH. On Windows you can use [PUTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) or on Linux you can just use the `ssh` commands.
 
