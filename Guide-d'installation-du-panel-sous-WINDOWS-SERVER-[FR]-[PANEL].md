@@ -10,5 +10,5 @@ Une fois connecté, suivez les étapes suivantes.
 1. Installez le logiciel Ampps https://www.ampps.com/downloads adequa à votre serveur.
 2. Ouvrir le panel de gestions Ampps.
 3. Créer une base de donnée pour l'installation du launcher.
-4. Suivez les étapes de l'installation.
-5. Amusez vous bien
+4. Téléchargez les sources du panel ici: https://github.com/MrDarkSkil/Launcher_Multigaming/archive/webpanel.zip
+5. Décompressez les sources dans le dossier `www` de Ampps qui se trouve normalement dans `C://Program Files (x86)/Ampps/www/`
