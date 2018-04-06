@@ -1,7 +1,8 @@
+## Install guides for: 
 ### Français // French
-Install Panel - Windows serveur [FR] <br>
-Install Panel - Debian 8 [FR] <br>
+Panel - Windows serveur <br>
+Panel - Debian 8 <br>
 ***
 ### Anglais // English
-Install Panel - Windows server [EN] <br> 
-Install Panel - Debian 8 [FR] <br>
+Panel - Windows server<br> 
+Panel - Debian 8<br>
