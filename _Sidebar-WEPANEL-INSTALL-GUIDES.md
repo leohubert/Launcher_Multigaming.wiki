@@ -11,4 +11,4 @@
 [Panel - Debian 8](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Web-panel-install-guide-for-DEBIAN-8-%5BEN%5D-%5BPANEL%5D)<br>
 [Issues ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Know-Issues)<br>
 <br>
-[What is Emodyz Support ? ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Emodyz-Support-%5BEB%5D)<br>
+[What is Emodyz Support ? ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Emodyz-Support-%5BEN%5D)<br>
