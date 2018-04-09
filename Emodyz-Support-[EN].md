@@ -1,7 +1,7 @@
 
 ### Emodyz Support, what is it?
 
-**Emodyz Support** is a system set up in the Launcher's Panel that allows us to have a return of the bugs, functionalities used etc ...
+**Emodyz Support** is a system set up in the Launcher's Panel that allows us to have a return of the bugs, functionalities used etc ...  
 **Namely no personal information such as Emails, Steam UID or other are recovered.**
 
 You will soon be able to consult your data here - http://indexer.emodyz.eu/
