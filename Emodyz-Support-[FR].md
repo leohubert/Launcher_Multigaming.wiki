@@ -1,23 +1,22 @@
-### Emodyz Support, qu'est ce que c'est ?
 
-**Emodyz Support** est un système mis en place dans le Panel du Launcher qui nous permet d'avoir un retour des bugs, fonctionnalités utilisées etc...  
-**A savoir aucunes informations personnelles telles que vos Emails, Steam UID ou autre ne sont récupérées.**
+### Emodyz Support, what is it?
 
-Vous pourrez bientôt consulter vos données ici - http://indexer.emodyz.eu/
+**Emodyz Support** is a system set up in the Launcher's Panel that allows us to have a return of the bugs, functionalities used etc ...
+**Namely no personal information such as Emails, Steam UID or other are recovered.**
 
-Nous ne collectons que le nombre de joueurs que vous avez, le nombre de serveurs que vous avez et les fonctionalités les plus utilisées.
+You will soon be able to consult your data here - http://indexer.emodyz.eu/
+
+We only collect the number of players you have, the number of servers you have and the most used features.
 
 
 ***
 
-Voici une liste des données collectées:
-- Nom du serveur
-- Version du Panel & Launcher
-- Nombre de joueurs
-- Nombre de serveurs
+Here is a list of the data collected:
+- Server name
+- Panel & Launcher Version
+- Numbers of players
+- Number of servers
 
-En plus de cela, nous récupérons les crashs du Panel afin de corriger celle-ci.
+In addition to that, we recover the Panel's crashes to fix it.
 
-Si vous souhaitez ne pas faire partie d'Emodyz Support lors de l'installation vous avez la possibilité de désactiver celle-ci dans l'onglet `Analytics`.
-
-
+If you do not want to be part of Emodyz Support during installation you have the option to disable it in the tab `Analytics`.
