@@ -4,7 +4,7 @@
 **Emodyz Support** is a system set up in the Launcher's Panel that allows us to have a return of the bugs, functionalities used etc ...  
 **Namely no personal information such as Emails, Steam UID or other are recovered.**
 
-You will soon be able to consult your data here - http://indexer.emodyz.eu/
+You can access your data from the launcher panel with the "Emodyz Support Access" button (visible only if Analytics enabled)
 
 We only collect the number of players you have, the number of servers you have and the most used features.
 
