@@ -1,7 +1,14 @@
-Welcome to the Launcher_Arma3 wiki!
-
-Tutoriel en français: 
-
-Etape 1: https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Guide-d'installation-du-panel-sous-DEBIAN-8-%5BFR%5D-%5BPANEL%5D<br>
-Etape 2: https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Configurer-le-launcher-%5BFR%5D-%5BLAUNCHER%5D<br>
-Etape 3: https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Créer-un-installateur-du-launcher-%5BFR%5D
+## Install guides for: 
+### Français // French
+[Panel - Windows serveur](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Guide-d'installation-du-panel-sous-WINDOWS-SERVER-%5BFR%5D-%5BPANEL%5D)<br>
+[Panel - Debian 8 ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Guide-d'installation-du-panel-sous-DEBIAN-8-%5BFR%5D-%5BPANEL%5D)<br>
+[Problèmes ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Probl%C3%A8mes-Connu)<br>
+<br>
+[Qu'est-ce qu'Emodyz Support ? ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Emodyz-Support-%5BFR%5D)<br>
+***
+### Anglais // English
+[Panel - Windows serveur](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Web-panel-install-guide-for-WINDOWS-SERVER-%5BEN%5D-%5BPANEL%5D)<br> 
+[Panel - Debian 8](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Web-panel-install-guide-for-DEBIAN-8-%5BEN%5D-%5BPANEL%5D)<br>
+[Issues ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Know-Issues)<br>
+<br>
+[What is Emodyz Support ? ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Emodyz-Support-%5BEN%5D)<br>
