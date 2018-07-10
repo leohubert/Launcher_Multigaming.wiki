@@ -13,3 +13,9 @@
 ## TaskForce Error's
 > ![](https://cdn.discordapp.com/attachments/431901495894605824/431901608138244098/6AGzd1F.png)
 > `Assurez-vous que le dossier TaskForce n'est pas vide`
+
+## Erreur lors de la création d'un serveur
+> ![](https://cdn.discordapp.com/attachments/382262072332779530/466252568587272193/Screenshot_1.png)
+> `Veuillez modifier votre fichier situé dans /etc/mysql/my.cnf`
+> `allez à la ligne 127 et dé commenter sql_mode`
+> `Assurez-vous que sql_mode soit comme ceci : sql_mode = `
