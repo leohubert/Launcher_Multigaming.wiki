@@ -2,7 +2,9 @@ Pour installer le panel, vous devez vous munir d'un VPS (VIRTUAL PRIVATE SERVER)
 
 VPS recommandé (selon votre modspack): https://www.ovh.com/fr/vps/vps-ssd.xml
 
-Quand vous avez votre VPS, vous pouvez vous y connecter en utilisant une connection SSH. Sur Windows vous pouvez utiliser [PUTTY] (http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) ou sur Linux vous pouvez utiliser la commande `ssh`.
+Quand vous avez votre VPS, vous pouvez vous y connecter en utilisant une connection SSH.
+Sur Windows vous pouvez utiliser [PUTTY] `http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html` 
+Sur Linux vous pouvez utiliser la commande `ssh`.
 
 Une fois connecté, suivez les étapes suivantes.
 
