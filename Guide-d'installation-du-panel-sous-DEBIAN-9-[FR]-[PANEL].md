@@ -6,9 +6,13 @@ Quand vous avez votre VPS, vous pouvez vous y connecter en utilisant une connect
 
 Une fois connecté, suivez les étapes suivantes.
 
-1. Copiez cette commande dans le terminal `apt-get update; apt-get upgrade`
-2. Copiez cette commande dans le terminal `apt install apache2 unzip php7.0 php7.0-mysql php7.0-curl git`
-3. Copiez cette commande dans le terminal `apt-get install mysql-server` et suivez le quide d'installation (en anglais).  
+1. Copiez cette commande dans le terminal `apt update; apt upgrade`
+2. Passont à l'installation de MYSQL Serveur, pour des besoins technique nous allons installer la version 5.7.<br />
+2.1 Copiez cette commande dans le terminal `cd /tmp` <br />
+2.2 Copiez cette commande dans le terminal `wget https://dev.mysql.com/get/mysql-apt-config_0.8.10-1_all.deb` <br />
+2.3 Copiez cette commande dans le terminal `sudo dpkg -i mysql-apt-config*` et choisissez Mysql 5.7 puis **OK** <br />
+2.4 Copiez cette commande dans le terminal `apt update`
+3. Copiez cette commande dans le terminal `apt install apache2 unzip php7.0 php7.0-mysql php7.0-curl git`
 4. Copiez cette commande dans le terminal `apt-get install phpmyadmin` et suivez le quide d'installation (en anglais).<br />
 4.1 Copiez cette commande dans le terminal `apt-get install libfcgi-dev libfcgi0ldbl libjpeg62-turbo-dev libmcrypt-dev libssl-dev libc-client2007e libc-client2007e-dev libxml2-dev libbz2-dev libcurl4-openssl-dev libjpeg-dev libpng-dev libfreetype6-dev libkrb5-dev libpq-dev libxml2-dev libxslt1-dev`
 5. Editez ce fichier (/etc/apache2/apache2.conf) avec cette commande `sudo nano /etc/apache2/apache2.conf` et cherchez cette ligne:
