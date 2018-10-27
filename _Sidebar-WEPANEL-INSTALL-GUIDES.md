@@ -9,6 +9,7 @@
 ### Anglais // English
 [Panel - Windows serveur](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Web-panel-install-guide-for-WINDOWS-SERVER-%5BEN%5D-%5BPANEL%5D)<br> 
 [Panel - Debian 8](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Web-panel-install-guide-for-DEBIAN-8-%5BEN%5D-%5BPANEL%5D)<br>
+[Panel - Debian 9.x](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Web-panel-install-guide-for-DEBIAN-9.x-%5BEN%5D-%5BPANEL%5D)<br>
 [Issues ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Know-Issues)<br>
 <br>
 [What is Emodyz Support ? ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Emodyz-Support-%5BEN%5D)<br>
