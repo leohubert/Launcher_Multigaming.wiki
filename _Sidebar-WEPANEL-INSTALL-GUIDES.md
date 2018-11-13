@@ -1,7 +1,6 @@
 ## Install guides for: 
 ### Français // French
 [Panel - Windows serveur](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Guide-d'installation-du-panel-sous-WINDOWS-SERVER-%5BFR%5D-%5BPANEL%5D)<br>
-[Panel - Debian 8 ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Guide-d'installation-du-panel-sous-DEBIAN-8-%5BFR%5D-%5BPANEL%5D)<br>
 [Panel - Debian 9.x ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Guide-d'installation-du-panel-sous-DEBIAN-9-%5BFR%5D-%5BPANEL%5D)<br>
 [Problèmes ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Probl%C3%A8mes-Connu)<br>
 <br>
@@ -9,7 +8,6 @@
 ***
 ### Anglais // English
 [Panel - Windows serveur](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Web-panel-install-guide-for-WINDOWS-SERVER-%5BEN%5D-%5BPANEL%5D)<br> 
-[Panel - Debian 8](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Web-panel-install-guide-for-DEBIAN-8-%5BEN%5D-%5BPANEL%5D)<br>
 [Panel - Debian 9.x](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Web-panel-install-guide-for-DEBIAN-9.x-%5BEN%5D-%5BPANEL%5D)<br>
 [Issues ](https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Know-Issues)<br>
 <br>
