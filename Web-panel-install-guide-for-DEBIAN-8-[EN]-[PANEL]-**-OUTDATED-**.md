@@ -1,3 +1,5 @@
+# ** OUTDATED **
+
 For install this panel you need to have a little VPS or more biggest and you need to have DEBIAN 8 on this VPS
 
 
