@@ -1,3 +1,5 @@
+# ** OUTDATED **
+
 Pour installer le panel, vous devez vous munir d'un VPS (VIRTUAL PRIVATE SERVER), muni de DEBIAN 8.
 
 VPS recommandé (selon votre modspack): https://www.ovh.com/fr/vps/vps-ssd.xml
