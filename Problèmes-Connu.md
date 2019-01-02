@@ -16,7 +16,7 @@
 
 ## Erreur lors de la création d'un serveur
 > ![](https://cdn.discordapp.com/attachments/382262072332779530/466252568587272193/Screenshot_1.png)<br>
-> `Veuillez crée le fichier avec la commande : nano /etc/mysql/conf.d/webpanel_mysql_disable.cnf`<br>
+> `Veuillez crée le fichier avec la commande :`<br><br>` nano /etc/mysql/conf.d/webpanel_mysql_disable.cnf`<br><br>
 > `écrivez ceci à l'intérieur :`<br><br>
 `[mysqld]`<br>
 `sql_mode="";`<br><br>
