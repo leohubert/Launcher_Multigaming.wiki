@@ -15,7 +15,9 @@
 > `Assurez-vous que le dossier TaskForce n'est pas vide`
 
 ## Erreur lors de la création d'un serveur
-> ![](https://cdn.discordapp.com/attachments/382262072332779530/466252568587272193/Screenshot_1.png)
-> `Veuillez modifier votre fichier situé dans /etc/mysql/my.cnf`
-> `allez à la ligne 127 et dé commenter sql_mode`
-> `Assurez-vous que sql_mode soit comme ceci : sql_mode = `
+> ![](https://cdn.discordapp.com/attachments/382262072332779530/466252568587272193/Screenshot_1.png)<br>
+> `Veuillez crée le fichier avec la commande : nano /etc/mysql/conf.d/webpanel_mysql_disable.cnf`<br>
+> `écrivez ceci à l'intérieur :`<br><br>
+`[mysqld]`<br>
+`sql_mode="";`<br><br>
+> `Sauvegarder avec CTRL+X et faite ensuite cette commande : service restart mysql`
