@@ -11,7 +11,7 @@ Une fois connecté, suivez les étapes suivantes.
 1. Copiez cette commande dans le terminal `apt update; apt upgrade`
 2. Passont à l'installation de MYSQL Serveur, pour des besoins technique nous allons installer la version 5.7.<br />
 2.1 Copiez cette commande dans le terminal `cd /tmp` <br />
-2.2 Copiez cette commande dans le terminal `wget https://dev.mysql.com/get/mysql-apt-config_0.8.10-1_all.deb` <br />
+2.2 Copiez cette commande dans le terminal `wget https://dev.mysql.com/get/mysql-apt-config_0.8.11-1_all.deb` <br />
 2.3 Copiez cette commande dans le terminal `sudo dpkg -i mysql-apt-config*` et choisissez Mysql 5.7 puis **OK** <br />
 2.4 Copiez cette commande dans le terminal `apt update`
 3. Copiez cette commande dans le terminal `apt install apache2 unzip php7.0 php7.0-mysql php7.0-curl git`<br />
