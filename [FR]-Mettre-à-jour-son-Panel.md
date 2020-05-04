@@ -16,7 +16,7 @@ _**NOTE :**_
  Si vous êtes sur un version très antérieur, <br>
 il sera important de procéder à l'import de certaine table dans votre base de donnée.
 
-Cette manipulation comporte un risque majeur de corruption de vos données ⚠️ `!! EFFECTUER UN BACKUP !!` ⚠️.<br>
+Cette manipulation comporte un risque majeur de corruption de vos données<br> ⚠️ `!! EFFECTUER UN BACKUP !!` ⚠️.<br>
 Si vous ne vous sentez pas à l'aise avec cette procédure, 
 nous restons à votre disposition pour l'effectué afin de vous garantir plus de sécurité.
 ***
