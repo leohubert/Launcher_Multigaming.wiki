@@ -1,1 +1,1 @@
-Copyright 2014-2018 Léo HUBERT
+Copyright 2014-2020 Léo HUBERT & FlashModz (© Emodyz)
