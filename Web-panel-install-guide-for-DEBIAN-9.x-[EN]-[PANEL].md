@@ -37,8 +37,8 @@ puis éditez la
 6. Write this command in the terminal `a2enmod rewrite`
 7. Write this command in the terminal `service apache2 restart`
 8. Write this command in the terminal `rm -rf /var/www/html`
-9. Next download the webpanel with this command <br /> `cd /var/www && git clone https://github.com/MrDarkSkil/Launcher_Multigaming.git -b webpanel html` <br />
+9. Next download the webpanel with this command <br /> `cd /var/www && git clone https://github.com/leohubert/Launcher_Multigaming_Panel.git html` <br />
 Or for the beta<br />
-`cd /var/www && git clone https://github.com/MrDarkSkil/Launcher_Multigaming.git -b webpanel-test html`
+`cd /var/www && git clone https://github.com/leohubert/Launcher_Multigaming_Panel.git -b dev html`
 10. Write this command in the terminal `chown -R www-data:www-data /var/www/html/games/; chmod -R 777 /var/www/html/configs/;`
 11. In your browser, go to your VPS or other IP and follow the installation steps

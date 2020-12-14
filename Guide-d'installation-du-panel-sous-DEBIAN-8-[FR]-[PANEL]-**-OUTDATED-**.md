@@ -32,8 +32,8 @@ puis éditez la
 6. Copiez cette commande dans le terminal `a2enmod rewrite`
 7. Copiez cette commande dans le terminal `service apache2 restart`
 8. Allez dans le dossier `/var/www` et tapez cette command `rm -rf /var/www/html`
-9. Puis, téléchargez le webpanel avec la command <br /> `cd /var/www && git clone https://github.com/MrDarkSkil/Launcher_Multigaming.git -b webpanel html`<br />
+9. Puis, téléchargez le webpanel avec la command <br /> `cd /var/www && git clone https://github.com/leohubert/Launcher_Multigaming_Panel.git html`<br />
 Ou <br />
-Pour la Bêta `cd /var/www && git clone https://github.com/MrDarkSkil/Launcher_Multigaming.git -b webpanel-test html`
+Pour la Bêta `cd /var/www && git clone https://github.com/leohubert/Launcher_Multigaming_Panel.git -b dev html`
 10. Copiez cette comamnde dans le terminal `chown -R www-data:www-data /var/www/html/games/; chmod -R 777 /var/www/html/configs/;`
 11. Dans votre navigateur, rendez-vous sur l'IP de votre VPS et suivez les étapes
