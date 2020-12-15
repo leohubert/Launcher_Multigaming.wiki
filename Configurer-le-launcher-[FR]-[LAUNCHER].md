@@ -23,14 +23,14 @@ bool modDev = true; /* enable or disable modDev */
 
 ```
 Vous devez changer ces trois variables.
-La variable "communityName" c'est le nom de votre communauté ;)
-La variable "apiUrl" est très importante, c'est grâce à celle ci que le launcher va pouvoir se connecter au panel, changez sa valeur par "http://ipdevotrepanel/"
+La variable `communityName` c'est le nom de votre communauté ;)
+La variable `apiUrl` est très importante, c'est grâce à celle ci que le launcher va pouvoir se connecter au panel, changez sa valeur par `http://ipdevotrepanel/`
 Le "modeDev" sert à désactiver la vérification automatique des mises à jours du launcher à son lancement. 
 
 Une fois le tout configuré, n'oubliez pas de changer les logos qui se trouve sur le launcher ;)
 puis compilez le tout.
 
-Une fois compiler, n’oubliez pas d'upload le launcher depuis le panel dans l'onglet "Settings", si il y a une erreur uploadez la grâce à FileZilla, dans le dossier "/var/www/html/games/launcher/" et renomer votre launcher en "launcher.exe"
+Une fois compiler, n’oubliez pas d'upload le launcher depuis le panel dans l'onglet `Settings`, si il y a une erreur uploadez la grâce à FileZilla, dans le dossier `/var/www/html/games/launcher/` et renomer votre launcher en `launcher.exe`
 
 
 ### ATTENTION ! ⚠️ 
