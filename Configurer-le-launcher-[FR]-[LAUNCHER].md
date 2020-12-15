@@ -8,10 +8,10 @@
 
 Pour commencer téléchargez Visual Studio 2017 [https://www.visualstudio.com/fr/](https://www.visualstudio.com/fr/)
 
-Une fois Visul Studio d'installé sur votre PC, télécharger le Launcher Mutligaming [ici](https://github.com/MrDarkSkil/Launcher_Multigaming/releases/tag/v5.0), décompressez le .zip et déplacez vous dedans.
-Normalement vous apercevrez plusieurs dossier dont un nommé " Launcher ", déplacez vous dedans et lancez le fichier " LauncherArma3.sln " avec VisualStudio.
+Une fois Visul Studio d'installé sur votre PC, télécharger la dernière version du Launcher Mutligaming [ici](https://github.com/leohubert/Launcher_Multigaming/releases), téléchargez et décompressez le .zip, puis déplacez vous dedans.
+Normalement vous apercevrez plusieurs dossier dont un nommé `Launcher`, déplacez vous dedans et lancez le fichier `LauncherArma3.sln` avec VisualStudio.
 
-Une fois le projet ouvert cherchez le fichier "Program.cs" [Link to this file ](https://github.com/MrDarkSkil/Launcher_Multigaming/blob/master/LauncherArma3/LauncherArma3/Program.cs) et éditez le.
+Une fois le projet ouvert cherchez le fichier [Program.cs](https://github.com/MrDarkSkil/Launcher_Multigaming/blob/master/LauncherArma3/LauncherArma3/Program.cs) et éditez le.
 
 ```c#
 /* GENERAL OPTIONS */
