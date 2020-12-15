@@ -1,6 +1,6 @@
 ### Avant de faire cela vous devez suivre l'un de ces tutoriels.
 
-[Configure Panel - Debian 9.x](https://github.com/leohubert/Launcher_Multigaming/wiki/Guide-d'installation-du-panel-sous-DEBIAN-9-%5BFR%5D-%5BPANEL%5D)
+[Configure Panel - Debian 9.x](https://github.com/leohubert/Launcher_Multigaming/wiki/Guide-d'installation-du-panel-sous-DEBIAN-9-%5BFR%5D-%5BPANEL%5D)  
 [Configure Panel - Windows Server](https://github.com/leohubert/Launcher_Multigaming/wiki/Guide-d'installation-du-panel-sous-WINDOWS-SERVER-%5BFR%5D-%5BPANEL%5D)
 
 https://github.com/MrDarkSkil/Launcher_Multigaming/wiki/Intall-guide-for-DEBIAN-8-%5BFR%5D-%5BPANEL%5D
