@@ -33,6 +33,8 @@ puis compilez le tout.
 Une fois compiler, n’oubliez pas d'upload le launcher depuis le panel dans l'onglet `Settings`, si il y a une erreur uploadez la grâce à FileZilla, dans le dossier `/var/www/html/games/launcher/` et renomer votre launcher en `launcher.exe`
 
 
+# Vous êtes maintenant prêt à passer à l'étape suivante ! [Créer un installateur](https://github.com/leohubert/Launcher_Multigaming/wiki/Cr%C3%A9er-un-installateur-du-launcher-%5BFR%5D)
+
 ### ATTENTION ! ⚠️ 
 
 Si vous avez un erreur lors de la compilation du type: 
